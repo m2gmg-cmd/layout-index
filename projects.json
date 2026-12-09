@@ -13770,7 +13770,113 @@
       ]
     },
     {
-      "name": "노형해오름 (동·호수 미상)",
+      "name": "노형해오름 디자인시안 105동",
+      "type": "아파트",
+      "status": "done",
+      "meta": {
+        "평형": "",
+        "위치": "",
+        "구조": ""
+      },
+      "cad": "",
+      "note": "렌더링 자료 일괄 등록 — 위치/평형/구조 정보 확인 필요. 담당자 검토 후 현장 정보 채워주세요.",
+      "alts": [
+        {
+          "code": "ALT-A",
+          "title": "",
+          "images": [
+            {
+              "cat": "기타",
+              "caption": "",
+              "src": "images/img-muw1nung0f9f43.jpg"
+            },
+            {
+              "cat": "욕실",
+              "caption": "",
+              "src": "images/img-muw1nupz0b1c35.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nurl38d01e.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nut4975434.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nuvnf212d9.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nuxyf5e32c.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nv08d68f98.jpg"
+            },
+            {
+              "cat": "발코니",
+              "caption": "",
+              "src": "images/img-muw1nv2e5038be.jpg"
+            },
+            {
+              "cat": "발코니",
+              "caption": "",
+              "src": "images/img-muw1nv4k86de24.jpg"
+            },
+            {
+              "cat": "침실",
+              "caption": "",
+              "src": "images/img-muw1nv6s8ef514.jpg"
+            },
+            {
+              "cat": "침실",
+              "caption": "",
+              "src": "images/img-muw1nv8z6d2fcc.jpg"
+            },
+            {
+              "cat": "발코니",
+              "caption": "",
+              "src": "images/img-muw1nvb9afb9f6.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nvdj8160b8.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nvfvc221e7.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nvike27585.jpg"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "src": "images/img-muw1nung0f9f43.jpg",
+        "caption": ""
+      },
+      "dwg": [
+        {
+          "file": "250305_해오름104동1401호.dwg",
+          "src": "cad/dwg/d-940abad9d161.dwg"
+        }
+      ],
+      "group": "노형해오름"
+    },
+    {
+      "name": "노형해오름 디자인시안",
       "type": "아파트",
       "status": "plan",
       "meta": {
@@ -13900,112 +14006,6 @@
         },
         {
           "src": "images/best/bmwac7dl6jywb.jpg"
-        }
-      ],
-      "group": "노형해오름"
-    },
-    {
-      "name": "노형해오름 디자인시안 105동",
-      "type": "아파트",
-      "status": "done",
-      "meta": {
-        "평형": "",
-        "위치": "",
-        "구조": ""
-      },
-      "cad": "",
-      "note": "렌더링 자료 일괄 등록 — 위치/평형/구조 정보 확인 필요. 담당자 검토 후 현장 정보 채워주세요.",
-      "alts": [
-        {
-          "code": "ALT-A",
-          "title": "",
-          "images": [
-            {
-              "cat": "기타",
-              "caption": "",
-              "src": "images/img-muw1nung0f9f43.jpg"
-            },
-            {
-              "cat": "욕실",
-              "caption": "",
-              "src": "images/img-muw1nupz0b1c35.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nurl38d01e.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nut4975434.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nuvnf212d9.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nuxyf5e32c.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nv08d68f98.jpg"
-            },
-            {
-              "cat": "발코니",
-              "caption": "",
-              "src": "images/img-muw1nv2e5038be.jpg"
-            },
-            {
-              "cat": "발코니",
-              "caption": "",
-              "src": "images/img-muw1nv4k86de24.jpg"
-            },
-            {
-              "cat": "침실",
-              "caption": "",
-              "src": "images/img-muw1nv6s8ef514.jpg"
-            },
-            {
-              "cat": "침실",
-              "caption": "",
-              "src": "images/img-muw1nv8z6d2fcc.jpg"
-            },
-            {
-              "cat": "발코니",
-              "caption": "",
-              "src": "images/img-muw1nvb9afb9f6.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nvdj8160b8.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nvfvc221e7.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nvike27585.jpg"
-            }
-          ]
-        }
-      ],
-      "cover": {
-        "src": "images/img-muw1nung0f9f43.jpg",
-        "caption": ""
-      },
-      "dwg": [
-        {
-          "file": "250305_해오름104동1401호.dwg",
-          "src": "cad/dwg/d-940abad9d161.dwg"
         }
       ],
       "group": "노형해오름"
@@ -22352,208 +22352,6 @@
       ]
     },
     {
-      "name": "연동대림아파트(연동e편한세상) 106동 (호수 미상)",
-      "type": "아파트",
-      "status": "done",
-      "meta": {
-        "평형": "공급29평",
-        "위치": "국기로14",
-        "구조": "3BAY",
-        "": "106동"
-      },
-      "cad": "",
-      "note": "현관 팬트리 신설 요청. 주방 아일랜드 L=1,800 확정. 안방 붙박이장 벽면 전체.",
-      "alts": [
-        {
-          "code": "ALT-A",
-          "title": "대면형",
-          "images": [
-            {
-              "cat": "평면도",
-              "caption": "",
-              "src": "images/img-mu2ej1fg3jge.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-mu2epk0tg7b1.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-mu2f2zy11z0u.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-mu2f3jouvp5p.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-mu2f3phmkfnx.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-mu2f3t95hi3v.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-mu2f44d3mke6.jpg"
-            },
-            {
-              "cat": "주방발코니",
-              "caption": "",
-              "src": "images/img-mu2f4jeq8b4e.jpg"
-            },
-            {
-              "cat": "안방",
-              "caption": "",
-              "src": "images/img-mu2f4tuk2amr.jpg"
-            },
-            {
-              "cat": "안방",
-              "caption": "",
-              "src": "images/img-mu2f4zkf92en.jpg"
-            },
-            {
-              "cat": "거실욕실",
-              "caption": "",
-              "src": "images/img-mu2f5g2odd7l.jpg"
-            },
-            {
-              "cat": "거실욕실",
-              "caption": "",
-              "src": "images/img-mu2f5jdsqmx7.jpg"
-            },
-            {
-              "cat": "안방욕실",
-              "caption": "",
-              "src": "images/img-mu2f5uat4u7m.jpg"
-            },
-            {
-              "cat": "입구방",
-              "caption": "",
-              "src": "images/img-mu2f64bz7wnz.jpg"
-            },
-            {
-              "cat": "입구방",
-              "caption": "",
-              "src": "images/img-mu2f67xuqp26.jpg"
-            },
-            {
-              "cat": "방2",
-              "caption": "",
-              "src": "images/img-mu2f6mcr3qem.jpg"
-            }
-          ]
-        },
-        {
-          "code": "ALT-B",
-          "title": "뚱냉",
-          "images": [
-            {
-              "cat": "평면도",
-              "caption": "",
-              "src": "images/img-mu57rl66qwfh.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-mu57rxgm5f8s.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-mu57s6tezm21.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-mu57s9tyrhat.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-mu57sr4tsztj.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-mu57t0dxgg76.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-mu57t5i88c6k.jpg"
-            },
-            {
-              "cat": "주방발코니",
-              "caption": "",
-              "src": "images/img-mu57tarxp8z0.jpg"
-            },
-            {
-              "cat": "안방",
-              "caption": "",
-              "src": "images/img-mu57tsp48hm5.jpg"
-            },
-            {
-              "cat": "안방",
-              "caption": "",
-              "src": "images/img-mu57ty1axpw1.jpg"
-            },
-            {
-              "cat": "거실욕실",
-              "caption": "",
-              "src": "images/img-mu57uaw8vn8w.jpg"
-            },
-            {
-              "cat": "거실욕실",
-              "caption": "",
-              "src": "images/img-mu57ue58nt9s.jpg"
-            },
-            {
-              "cat": "안방욕실",
-              "caption": "",
-              "src": "images/img-mu57ur5ikuf6.jpg"
-            },
-            {
-              "cat": "현관",
-              "caption": "",
-              "src": "images/img-mu57uxprnc0l.jpg"
-            },
-            {
-              "cat": "현관",
-              "caption": "",
-              "src": "images/img-mu57v94uz9bl.jpg"
-            },
-            {
-              "cat": "입구방",
-              "caption": "",
-              "src": "images/img-mu57virwjev6.jpg"
-            },
-            {
-              "cat": "입구방",
-              "caption": "",
-              "src": "images/img-mu57vrrgbnm3.jpg"
-            },
-            {
-              "cat": "방2",
-              "caption": "",
-              "src": "images/img-mu57vw443f67.jpg"
-            }
-          ]
-        }
-      ],
-      "cover": {
-        "src": "images/img-mu2ef0y0iaca.jpg",
-        "caption": ""
-      },
-      "group": "연동대림아파트(연동e편한세상)"
-    },
-    {
       "name": "연동대림아파트(연동e편한세상) 디자인시안 34평",
       "type": "아파트",
       "status": "done",
@@ -29607,6 +29405,208 @@
       ],
       "cover": {
         "src": "images/img-mulzvyzpy1kl.jpg",
+        "caption": ""
+      },
+      "group": "연동대림아파트(연동e편한세상)"
+    },
+    {
+      "name": "연동대림아파트(연동e편한세상) 디자인시안 106동",
+      "type": "아파트",
+      "status": "done",
+      "meta": {
+        "평형": "공급29평",
+        "위치": "국기로14",
+        "구조": "3BAY",
+        "": "106동"
+      },
+      "cad": "",
+      "note": "현관 팬트리 신설 요청. 주방 아일랜드 L=1,800 확정. 안방 붙박이장 벽면 전체.",
+      "alts": [
+        {
+          "code": "ALT-A",
+          "title": "대면형",
+          "images": [
+            {
+              "cat": "평면도",
+              "caption": "",
+              "src": "images/img-mu2ej1fg3jge.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-mu2epk0tg7b1.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-mu2f2zy11z0u.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-mu2f3jouvp5p.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-mu2f3phmkfnx.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-mu2f3t95hi3v.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-mu2f44d3mke6.jpg"
+            },
+            {
+              "cat": "주방발코니",
+              "caption": "",
+              "src": "images/img-mu2f4jeq8b4e.jpg"
+            },
+            {
+              "cat": "안방",
+              "caption": "",
+              "src": "images/img-mu2f4tuk2amr.jpg"
+            },
+            {
+              "cat": "안방",
+              "caption": "",
+              "src": "images/img-mu2f4zkf92en.jpg"
+            },
+            {
+              "cat": "거실욕실",
+              "caption": "",
+              "src": "images/img-mu2f5g2odd7l.jpg"
+            },
+            {
+              "cat": "거실욕실",
+              "caption": "",
+              "src": "images/img-mu2f5jdsqmx7.jpg"
+            },
+            {
+              "cat": "안방욕실",
+              "caption": "",
+              "src": "images/img-mu2f5uat4u7m.jpg"
+            },
+            {
+              "cat": "입구방",
+              "caption": "",
+              "src": "images/img-mu2f64bz7wnz.jpg"
+            },
+            {
+              "cat": "입구방",
+              "caption": "",
+              "src": "images/img-mu2f67xuqp26.jpg"
+            },
+            {
+              "cat": "방2",
+              "caption": "",
+              "src": "images/img-mu2f6mcr3qem.jpg"
+            }
+          ]
+        },
+        {
+          "code": "ALT-B",
+          "title": "뚱냉",
+          "images": [
+            {
+              "cat": "평면도",
+              "caption": "",
+              "src": "images/img-mu57rl66qwfh.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-mu57rxgm5f8s.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-mu57s6tezm21.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-mu57s9tyrhat.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-mu57sr4tsztj.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-mu57t0dxgg76.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-mu57t5i88c6k.jpg"
+            },
+            {
+              "cat": "주방발코니",
+              "caption": "",
+              "src": "images/img-mu57tarxp8z0.jpg"
+            },
+            {
+              "cat": "안방",
+              "caption": "",
+              "src": "images/img-mu57tsp48hm5.jpg"
+            },
+            {
+              "cat": "안방",
+              "caption": "",
+              "src": "images/img-mu57ty1axpw1.jpg"
+            },
+            {
+              "cat": "거실욕실",
+              "caption": "",
+              "src": "images/img-mu57uaw8vn8w.jpg"
+            },
+            {
+              "cat": "거실욕실",
+              "caption": "",
+              "src": "images/img-mu57ue58nt9s.jpg"
+            },
+            {
+              "cat": "안방욕실",
+              "caption": "",
+              "src": "images/img-mu57ur5ikuf6.jpg"
+            },
+            {
+              "cat": "현관",
+              "caption": "",
+              "src": "images/img-mu57uxprnc0l.jpg"
+            },
+            {
+              "cat": "현관",
+              "caption": "",
+              "src": "images/img-mu57v94uz9bl.jpg"
+            },
+            {
+              "cat": "입구방",
+              "caption": "",
+              "src": "images/img-mu57virwjev6.jpg"
+            },
+            {
+              "cat": "입구방",
+              "caption": "",
+              "src": "images/img-mu57vrrgbnm3.jpg"
+            },
+            {
+              "cat": "방2",
+              "caption": "",
+              "src": "images/img-mu57vw443f67.jpg"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "src": "images/img-mu2ef0y0iaca.jpg",
         "caption": ""
       },
       "group": "연동대림아파트(연동e편한세상)"
