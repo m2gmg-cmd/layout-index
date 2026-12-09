@@ -76,6 +76,8 @@
   .chat-side{display:grid;grid-template-rows:1fr 1fr;gap:14px}
   .chat-side figure{display:flex;flex-direction:column;min-height:0}
   .chat-side .ph{flex:1;min-height:0}
+  .chat-main{display:flex;flex-direction:column;gap:14px;min-width:0}
+  .chat-main .ph{aspect-ratio:3/4}
   .phone{background:#B7C9D6;border-radius:18px;padding:0;overflow:hidden;border:8px solid #1E2126;box-shadow:0 10px 30px rgba(0,0,0,.12);display:flex;flex-direction:column;height:600px}
   .phone .bar{background:#A9BCCB;padding:10px 12px;font-size:13px;font-weight:600;display:flex;justify-content:space-between;align-items:center;color:#1f2a33}
   .phone .bar small{font-weight:400;opacity:.7}
@@ -156,6 +158,7 @@
     .step-grid{grid-template-columns:1fr;gap:32px}
     .chat-row{grid-template-columns:1fr}
     .chat-row .phone{height:520px;max-width:380px;width:100%;margin:0 auto}
+    .chat-main figure{max-width:380px;width:100%;margin:0 auto}
     .chat-side{grid-template-rows:none;grid-template-columns:1fr 1fr}
     .chat-side .ph{aspect-ratio:3/4}
     .photos.wide-first .ph{height:300px}
@@ -235,6 +238,7 @@
       <figure class="sched"><div class="ph"><img src="images/process/schedule.jpg" alt="공정 일정표 예시" /></div><figcaption>공정 일정표 예시 · 누르면 크게 보기</figcaption></figure>
     </div>
     <div class="chat-row">
+      <div class="chat-main">
       <div class="phone" aria-label="공사 소통방 예시 화면">
         <div class="bar"><span>○○아파트 ○○○호 공사방</span><small>4</small></div>
         <div class="msgs">
@@ -248,8 +252,10 @@
           <div class="m me"><div class="b">꼼꼼하게 해주셔서 안심되네요 👍</div></div>
         </div>
       </div>
+      <figure><div class="ph"><img src="images/process/prep-elevator.jpg" alt="엘리베이터 내부 보양" /></div><figcaption>엘리베이터 내부 보양</figcaption></figure>
+      </div>
       <div class="chat-side">
-      <figure><div class="ph"><img src="images/process/prep-protect.jpg" alt="공용 복도 보양" /></div><figcaption>엘리베이터·복도 바닥 보양</figcaption></figure>
+      <figure><div class="ph"><img src="images/process/prep-protect.jpg" alt="공용 복도 보양" /></div><figcaption>공용 복도 바닥 보양</figcaption></figure>
       <figure><div class="ph"><img src="images/process/prep-notice.jpg" alt="공사 안내문" /></div><figcaption>이웃 세대 공사안내문</figcaption></figure>
       </div>
     </div>
