@@ -13770,112 +13770,6 @@
       ]
     },
     {
-      "name": "노형해오름 105동 (호수 미상)",
-      "type": "아파트",
-      "status": "done",
-      "meta": {
-        "평형": "",
-        "위치": "",
-        "구조": ""
-      },
-      "cad": "",
-      "note": "렌더링 자료 일괄 등록 — 위치/평형/구조 정보 확인 필요. 담당자 검토 후 현장 정보 채워주세요.",
-      "alts": [
-        {
-          "code": "ALT-A",
-          "title": "",
-          "images": [
-            {
-              "cat": "기타",
-              "caption": "",
-              "src": "images/img-muw1nung0f9f43.jpg"
-            },
-            {
-              "cat": "욕실",
-              "caption": "",
-              "src": "images/img-muw1nupz0b1c35.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nurl38d01e.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nut4975434.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nuvnf212d9.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nuxyf5e32c.jpg"
-            },
-            {
-              "cat": "거실",
-              "caption": "",
-              "src": "images/img-muw1nv08d68f98.jpg"
-            },
-            {
-              "cat": "발코니",
-              "caption": "",
-              "src": "images/img-muw1nv2e5038be.jpg"
-            },
-            {
-              "cat": "발코니",
-              "caption": "",
-              "src": "images/img-muw1nv4k86de24.jpg"
-            },
-            {
-              "cat": "침실",
-              "caption": "",
-              "src": "images/img-muw1nv6s8ef514.jpg"
-            },
-            {
-              "cat": "침실",
-              "caption": "",
-              "src": "images/img-muw1nv8z6d2fcc.jpg"
-            },
-            {
-              "cat": "발코니",
-              "caption": "",
-              "src": "images/img-muw1nvb9afb9f6.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nvdj8160b8.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nvfvc221e7.jpg"
-            },
-            {
-              "cat": "주방",
-              "caption": "",
-              "src": "images/img-muw1nvike27585.jpg"
-            }
-          ]
-        }
-      ],
-      "cover": {
-        "src": "images/img-muw1nung0f9f43.jpg",
-        "caption": ""
-      },
-      "dwg": [
-        {
-          "file": "250305_해오름104동1401호.dwg",
-          "src": "cad/dwg/d-940abad9d161.dwg"
-        }
-      ],
-      "group": "노형해오름"
-    },
-    {
       "name": "노형해오름 (동·호수 미상)",
       "type": "아파트",
       "status": "plan",
@@ -14006,6 +13900,112 @@
         },
         {
           "src": "images/best/bmwac7dl6jywb.jpg"
+        }
+      ],
+      "group": "노형해오름"
+    },
+    {
+      "name": "노형해오름 디자인시안 105동",
+      "type": "아파트",
+      "status": "done",
+      "meta": {
+        "평형": "",
+        "위치": "",
+        "구조": ""
+      },
+      "cad": "",
+      "note": "렌더링 자료 일괄 등록 — 위치/평형/구조 정보 확인 필요. 담당자 검토 후 현장 정보 채워주세요.",
+      "alts": [
+        {
+          "code": "ALT-A",
+          "title": "",
+          "images": [
+            {
+              "cat": "기타",
+              "caption": "",
+              "src": "images/img-muw1nung0f9f43.jpg"
+            },
+            {
+              "cat": "욕실",
+              "caption": "",
+              "src": "images/img-muw1nupz0b1c35.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nurl38d01e.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nut4975434.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nuvnf212d9.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nuxyf5e32c.jpg"
+            },
+            {
+              "cat": "거실",
+              "caption": "",
+              "src": "images/img-muw1nv08d68f98.jpg"
+            },
+            {
+              "cat": "발코니",
+              "caption": "",
+              "src": "images/img-muw1nv2e5038be.jpg"
+            },
+            {
+              "cat": "발코니",
+              "caption": "",
+              "src": "images/img-muw1nv4k86de24.jpg"
+            },
+            {
+              "cat": "침실",
+              "caption": "",
+              "src": "images/img-muw1nv6s8ef514.jpg"
+            },
+            {
+              "cat": "침실",
+              "caption": "",
+              "src": "images/img-muw1nv8z6d2fcc.jpg"
+            },
+            {
+              "cat": "발코니",
+              "caption": "",
+              "src": "images/img-muw1nvb9afb9f6.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nvdj8160b8.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nvfvc221e7.jpg"
+            },
+            {
+              "cat": "주방",
+              "caption": "",
+              "src": "images/img-muw1nvike27585.jpg"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "src": "images/img-muw1nung0f9f43.jpg",
+        "caption": ""
+      },
+      "dwg": [
+        {
+          "file": "250305_해오름104동1401호.dwg",
+          "src": "cad/dwg/d-940abad9d161.dwg"
         }
       ],
       "group": "노형해오름"
