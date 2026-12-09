@@ -11312,11 +11312,6 @@
             "orig": "images/progress/290431f56961c87.jpg"
           },
           {
-            "src": "images/best/u-33ea9aeebaa622e.jpg",
-            "room": "거실",
-            "orig": "images/progress/33ea9aeebaa622e.jpg"
-          },
-          {
             "src": "images/best/u-16096f5a22babfb.jpg",
             "room": "거실",
             "orig": "images/progress/16096f5a22babfb.jpg"
@@ -11332,11 +11327,6 @@
             "orig": "images/progress/efa7cb3a51bcba2.jpg"
           },
           {
-            "src": "images/best/u-3505b3c2c630549.jpg",
-            "room": "거실",
-            "orig": "images/progress/3505b3c2c630549.jpg"
-          },
-          {
             "src": "images/best/u-10eb9f2fa823352.jpg",
             "room": "주방",
             "orig": "images/progress/10eb9f2fa823352.jpg"
@@ -11344,11 +11334,6 @@
           {
             "src": "images/progress/d6af5c6a4b272a8.jpg",
             "room": "주방"
-          },
-          {
-            "src": "images/best/u-175fa952600c3af.jpg",
-            "room": "주방",
-            "orig": "images/progress/175fa952600c3af.jpg"
           },
           {
             "src": "images/best/u-3fb7378c7be01ae.jpg",
@@ -11371,10 +11356,6 @@
             "orig": "images/progress/93b453b2c6d0819.jpg"
           },
           {
-            "src": "images/progress/a2bccf0b5beba19.jpg",
-            "room": "주방"
-          },
-          {
             "src": "images/best/u-eabad6428a9cac3.jpg",
             "room": "주방",
             "orig": "images/progress/eabad6428a9cac3.jpg"
@@ -11383,16 +11364,6 @@
             "src": "images/best/u-bd4dca51d85cbe6.jpg",
             "room": "주방",
             "orig": "images/progress/bd4dca51d85cbe6.jpg"
-          },
-          {
-            "src": "images/best/u-f7ae6a39b23089c.jpg",
-            "room": "주방",
-            "orig": "images/progress/f7ae6a39b23089c.jpg"
-          },
-          {
-            "src": "images/best/u-8c7b781a38b861f.jpg",
-            "room": "주방",
-            "orig": "images/progress/8c7b781a38b861f.jpg"
           },
           {
             "src": "images/best/u-de9412ad2029d0c.jpg",
@@ -11427,26 +11398,12 @@
             "orig": "images/progress/40341ee969bbd24.jpg"
           },
           {
-            "src": "images/best/u-ab379b6bbbbfe2c.jpg",
-            "room": "욕실",
-            "orig": "images/progress/ab379b6bbbbfe2c.jpg"
-          },
-          {
             "src": "images/best/u-a4f98d6d9980031.jpg",
             "room": "욕실",
             "orig": "images/progress/a4f98d6d9980031.jpg"
           },
           {
             "src": "images/progress/0d7f38c66532fa0.jpg",
-            "room": "욕실"
-          },
-          {
-            "src": "images/best/u-565e78d0f741058.jpg",
-            "room": "욕실",
-            "orig": "images/progress/565e78d0f741058.jpg"
-          },
-          {
-            "src": "images/progress/ebb533b89901729.jpg",
             "room": "욕실"
           },
           {
@@ -11457,16 +11414,6 @@
             "src": "images/best/u-640fb3575fd3966.jpg",
             "room": "욕실",
             "orig": "images/progress/640fb3575fd3966.jpg"
-          },
-          {
-            "src": "images/best/u-945e52c38e73cc1.jpg",
-            "room": "욕실",
-            "orig": "images/progress/945e52c38e73cc1.jpg"
-          },
-          {
-            "src": "images/best/u-0bdc6659c5c0f48.jpg",
-            "room": "욕실",
-            "orig": "images/progress/0bdc6659c5c0f48.jpg"
           },
           {
             "src": "images/best/u-9304a480ba4f0fc.jpg",
@@ -11492,11 +11439,6 @@
             "src": "images/best/u-f97fe66f56e27a2.jpg",
             "room": "침실",
             "orig": "images/progress/f97fe66f56e27a2.jpg"
-          },
-          {
-            "src": "images/best/u-562eae614af0596.jpg",
-            "room": "침실",
-            "orig": "images/progress/562eae614af0596.jpg"
           },
           {
             "src": "images/best/u-4fdfb220b29d5ef.jpg",
@@ -11589,10 +11531,6 @@
             "orig": "images/progress/5526e95c2d3d954.jpg"
           },
           {
-            "src": "images/progress/48a53c6fb93f1f4.jpg",
-            "room": "드레스룸"
-          },
-          {
             "src": "images/best/u-f92a1086c76950c.jpg",
             "room": "드레스룸",
             "orig": "images/progress/f92a1086c76950c.jpg"
@@ -11614,11 +11552,6 @@
           {
             "src": "images/progress/b10a45c411cf624.jpg",
             "room": "기타"
-          },
-          {
-            "src": "images/best/u-fe41edc1d0b6e75.jpg",
-            "room": "기타",
-            "orig": "images/progress/fe41edc1d0b6e75.jpg"
           },
           {
             "src": "images/progress/c537f284a69661c.jpg",
@@ -11689,11 +11622,6 @@
           "grade": 2
         },
         {
-          "src": "images/best/u-3505b3c2c630549.jpg",
-          "room": "거실",
-          "grade": 2
-        },
-        {
           "src": "images/best/u-10eb9f2fa823352.jpg",
           "room": "주방",
           "grade": 3
@@ -11719,11 +11647,6 @@
           "grade": 2
         },
         {
-          "src": "images/best/u-8c7b781a38b861f.jpg",
-          "room": "주방",
-          "grade": 2
-        },
-        {
           "src": "images/best/u-de9412ad2029d0c.jpg",
           "room": "욕실",
           "grade": 3
@@ -11742,11 +11665,6 @@
           "src": "images/best/u-9304a480ba4f0fc.jpg",
           "room": "욕실",
           "grade": 3
-        },
-        {
-          "src": "images/best/u-562eae614af0596.jpg",
-          "room": "침실",
-          "grade": 2
         },
         {
           "src": "images/best/u-4fdfb220b29d5ef.jpg",
