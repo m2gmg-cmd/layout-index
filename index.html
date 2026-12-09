@@ -169,7 +169,7 @@
   .folder.open .chev { transform: rotate(90deg); }
   .folder .cnt { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--graphite); flex: 0 0 auto; }
   .folder.has-active .t { color: var(--blue); }
-  .item.child { padding-left: 34px; }
+  .item.child { padding-left: 26px; }
   .item.child .t { font-size: 12px; }
   @media (prefers-reduced-motion: reduce) { .folder .chev { transition: none; } }
 
@@ -720,10 +720,9 @@ function shortName(p, g) {
   return n;
 }
 
-// 목록 표시: 폴더 안에선 동·호수만, 그 외엔 "단지명 동·호수" 순서 (괄호 속 별칭은 목록에서만 생략해 동·호수가 잘리지 않게)
+// 목록 표시: 폴더 안·밖 모두 "단지명 동·호수" 순서 (괄호 속 별칭은 목록에서만 생략해 동·호수가 잘리지 않게)
 function nameHtml(p, child) {
   const g = groupOf(p), sn = shortName(p, g);
-  if (child) return esc(sn);
   if (sn === p.name) return esc(p.name);
   return esc(g.replace(/\s*\([^)]*\)\s*$/, "") + " " + sn);
 }
