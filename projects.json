@@ -24647,66 +24647,6 @@
       ]
     },
     {
-      "name": "영도제나빌 102동 1001호",
-      "type": "아파트",
-      "status": "done",
-      "meta": {
-        "평형": "",
-        "위치": "",
-        "구조": ""
-      },
-      "cad": "",
-      "note": "엠제곱 2023 폴더 일괄 등록 — 위치/평형/구조 정보 확인 필요. 담당자 검토 후 현장 정보 채워주세요.",
-      "alts": [
-        {
-          "code": "ALT-A",
-          "title": "",
-          "images": [
-            {
-              "cat": "평면도",
-              "caption": "전기·조명",
-              "src": "images/img-cad-407a3d7d7f.jpg"
-            },
-            {
-              "cat": "평면도",
-              "caption": "천정도",
-              "src": "images/img-cad-67ff325174.jpg"
-            },
-            {
-              "cat": "평면도",
-              "caption": "가구도면",
-              "src": "images/img-cad-3f5550241c.jpg"
-            }
-          ]
-        }
-      ],
-      "cover": {
-        "src": "images/img-cad-407a3d7d7f.jpg",
-        "caption": ""
-      },
-      "cadPlans": [
-        {
-          "title": "전기·조명",
-          "pdf": "cad/cad-82d758c85e.pdf",
-          "img": "images/img-cad-407a3d7d7f.jpg",
-          "file": "230810_영도제나빌 102동 1001호_전기조명.pdf"
-        },
-        {
-          "title": "천정도",
-          "pdf": "cad/cad-d7c95e5293.pdf",
-          "img": "images/img-cad-67ff325174.jpg",
-          "file": "230821_영도 제나빌 102동 1001호_천정도.pdf"
-        },
-        {
-          "title": "가구도면",
-          "pdf": "cad/cad-e3992e7f43.pdf",
-          "img": "images/img-cad-3f5550241c.jpg",
-          "file": "230821_영도제나빌 102동 1001호_가구도면(평면).pdf"
-        }
-      ],
-      "group": "영도제나빌"
-    },
-    {
       "name": "일도대림 203동 203호",
       "type": "아파트",
       "status": "done",
