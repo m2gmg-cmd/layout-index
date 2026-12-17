@@ -122,7 +122,7 @@
           },
           {
             "src": "images/progress/cb92983d87e865a.jpg",
-            "room": "드레스룸"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c9377af5927e784.jpg",
@@ -146,7 +146,7 @@
           },
           {
             "src": "images/progress/c7f98e9ab1b2825.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/c4703f1368388d2.jpg",
@@ -234,11 +234,11 @@
           },
           {
             "src": "images/progress/3c7d34999fda8aa.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/8f42f8a2c28892b.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/349e95f44353c4a.jpg",
@@ -246,7 +246,7 @@
           },
           {
             "src": "images/progress/a636a129b70fc16.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/ee7a556e1338921.jpg",
@@ -258,7 +258,7 @@
           },
           {
             "src": "images/progress/f086e203a84f7ee.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/1249c174c4a4bac.jpg",
@@ -286,7 +286,7 @@
           },
           {
             "src": "images/progress/d04b9c9531691e1.jpg",
-            "room": "거실"
+            "room": "주방"
           },
           {
             "src": "images/progress/2caf4b9e8267dde.jpg",
@@ -314,7 +314,7 @@
           },
           {
             "src": "images/progress/f28cd87f8080f28.jpg",
-            "room": "기타"
+            "room": "발코니"
           }
         ],
         "중": [
@@ -361,7 +361,7 @@
           {
             "src": "images/progress/c301344bdab5a1d.jpg",
             "cat": "도배",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/cace865dea497bd.jpg",
@@ -865,7 +865,7 @@
           },
           {
             "src": "images/best/u-ae9e66c1eab415c.jpg",
-            "room": "기타",
+            "room": "거실",
             "orig": "images/progress/ae9e66c1eab415c.jpg"
           },
           {
@@ -1676,7 +1676,7 @@
         "전": [
           {
             "src": "images/progress/cac550ef8f4dcba.jpg",
-            "room": "침실"
+            "room": "안방"
           },
           {
             "src": "images/progress/c9288eb3a988c60.jpg",
@@ -1688,7 +1688,7 @@
           },
           {
             "src": "images/progress/c5f17c40dbbfb90.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/c095eb4eeeb648c.jpg",
@@ -1796,7 +1796,7 @@
           },
           {
             "src": "images/progress/a8c94d2f95224fc.jpg",
-            "room": "침실"
+            "room": "안방"
           },
           {
             "src": "images/progress/ebbb3ac46909fd2.jpg",
@@ -2224,7 +2224,7 @@
           },
           {
             "src": "images/progress/c61e0bc9a57615b.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/c7b2df4b043d972.jpg",
@@ -2236,7 +2236,7 @@
           },
           {
             "src": "images/progress/cce7391d3f7a4a3.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/c119ced74284c79.jpg",
@@ -2248,7 +2248,7 @@
           },
           {
             "src": "images/progress/cbf7ff809d6747c.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/ca0f487c20499cb.jpg",
@@ -2264,7 +2264,7 @@
           },
           {
             "src": "images/progress/9747fb8cd7ae73e.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/debbba566841e7d.jpg",
@@ -2280,7 +2280,7 @@
           },
           {
             "src": "images/progress/bfc097fecd7317b.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/823a32f53a064ae.jpg",
@@ -2288,7 +2288,7 @@
           },
           {
             "src": "images/progress/937af74da5dca1e.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/fdf35fe0fc63c54.jpg",
@@ -2296,7 +2296,7 @@
           },
           {
             "src": "images/progress/a70e450e5bbced3.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/8f7deb35ceda050.jpg",
@@ -2336,7 +2336,7 @@
           },
           {
             "src": "images/progress/e8fd2881647b64d.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/af3cb3843e6e12f.jpg",
@@ -2396,7 +2396,7 @@
           },
           {
             "src": "images/progress/8deee52ece23eb0.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/553f4fb7d0eefcd.jpg",
@@ -2416,7 +2416,7 @@
           {
             "src": "images/progress/c109262c8301aba.jpg",
             "cat": "철거",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/c902773eb818546.jpg",
@@ -2451,7 +2451,7 @@
           {
             "src": "images/progress/cf67e862a968340.jpg",
             "cat": "타일",
-            "room": "욕실"
+            "room": "현관"
           },
           {
             "src": "images/progress/c721275104149fe.jpg",
@@ -2591,7 +2591,7 @@
           },
           {
             "src": "images/best/u-a9c61746ef98c9f.jpg",
-            "room": "드레스룸",
+            "room": "기타",
             "orig": "images/progress/a9c61746ef98c9f.jpg"
           },
           {
@@ -3040,7 +3040,7 @@
           },
           {
             "src": "images/progress/cfe946d8772a15c.jpg",
-            "room": "안방"
+            "room": "현관"
           },
           {
             "src": "images/progress/c230b66b993c8a5.jpg",
@@ -3048,7 +3048,7 @@
           },
           {
             "src": "images/progress/c4008565e084173.jpg",
-            "room": "거실"
+            "room": "현관"
           },
           {
             "src": "images/progress/cae9346a845660f.jpg",
@@ -3120,7 +3120,7 @@
           },
           {
             "src": "images/progress/ad4001cdcc2ff9f.jpg",
-            "room": "거실"
+            "room": "현관"
           },
           {
             "src": "images/progress/45867aa2aeb1b56.jpg",
@@ -3136,7 +3136,7 @@
           },
           {
             "src": "images/progress/c1aa22f79350933.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/fb1ec900b6233de.jpg",
@@ -3259,7 +3259,7 @@
           {
             "src": "images/progress/cd4a8c406a11a86.jpg",
             "cat": "탄성,케라폭시",
-            "room": "욕실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c77a20ba5b1b43b.jpg",
@@ -3362,7 +3362,7 @@
           },
           {
             "src": "images/progress/aa864868462cc0d.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/best/u-a11707a3ab83c07.jpg",
@@ -3402,7 +3402,7 @@
           },
           {
             "src": "images/progress/a7a8388555420ac.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/best/u-adc65b54b7825c3.jpg",
@@ -3542,7 +3542,7 @@
         },
         {
           "src": "images/progress/a7a8388555420ac.jpg",
-          "room": "기타",
+          "room": "주방",
           "grade": 2
         }
       ]
@@ -3926,7 +3926,7 @@
           },
           {
             "src": "images/progress/961f27b6ed2c114.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/b5d3077720e7c21.jpg",
@@ -5080,7 +5080,7 @@
           },
           {
             "src": "images/progress/034e9a4aa597db7.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/c56b7d022aa3133.jpg",
@@ -6449,7 +6449,7 @@
           {
             "src": "images/progress/c6f94726578fb1b.jpg",
             "cat": "도어",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/c4c1d53484ea458.jpg",
@@ -6460,7 +6460,7 @@
         "후": [
           {
             "src": "images/progress/abdffa7ae0da1ee.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/a183113dcce5596.jpg",
@@ -6472,7 +6472,7 @@
           },
           {
             "src": "images/progress/a16aece056ad270.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/a696177d96a6645.jpg",
@@ -6593,7 +6593,7 @@
           },
           {
             "src": "images/best/u-a310617671b49e5.jpg",
-            "room": "침실",
+            "room": "안방",
             "orig": "images/progress/a310617671b49e5.jpg"
           },
           {
@@ -6668,7 +6668,7 @@
           },
           {
             "src": "images/best/u-ad005529bdf4e13.jpg",
-            "room": "기타",
+            "room": "거실",
             "orig": "images/progress/ad005529bdf4e13.jpg"
           },
           {
@@ -6872,12 +6872,12 @@
           },
           {
             "src": "images/best/u-aa268cba0ac051a.jpg",
-            "room": "기타",
+            "room": "거실",
             "orig": "images/progress/aa268cba0ac051a.jpg"
           },
           {
             "src": "images/best/u-a204b440dd10b8a.jpg",
-            "room": "기타",
+            "room": "거실",
             "orig": "images/progress/a204b440dd10b8a.jpg"
           },
           {
@@ -7113,7 +7113,7 @@
         },
         {
           "src": "images/best/u-a310617671b49e5.jpg",
-          "room": "침실",
+          "room": "안방",
           "grade": 3,
           "orig": "images/progress/a310617671b49e5.jpg"
         },
@@ -7814,11 +7814,11 @@
           },
           {
             "src": "images/progress/c57458890a45162.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/c70f848e69b9017.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/c162ec0638401e6.jpg",
@@ -7830,7 +7830,7 @@
           },
           {
             "src": "images/progress/c89c24ce6e9e1c3.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/c011cbb0859b010.jpg",
@@ -7854,7 +7854,7 @@
           },
           {
             "src": "images/progress/445e1a1f246f7c2.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/f4a0792e23071f6.jpg",
@@ -7882,11 +7882,11 @@
           },
           {
             "src": "images/progress/b9b6c55571a66a2.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/a23655c75d5ccca.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/62871d3ebd60e22.jpg",
@@ -7914,7 +7914,7 @@
           },
           {
             "src": "images/progress/cfb4069cb9ab807.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/03e7557ca207dc0.jpg",
@@ -8136,7 +8136,7 @@
         },
         {
           "src": "images/progress/c1ffa389fa12c9d.jpg",
-          "room": "침실",
+          "room": "안방",
           "grade": 3
         }
       ]
@@ -8315,11 +8315,11 @@
           },
           {
             "src": "images/progress/c3fb66be2838274.jpg",
-            "room": "침실"
+            "room": "기타"
           },
           {
             "src": "images/progress/c4db74bceb54fbb.jpg",
-            "room": "욕실"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/c5c9dfe693356af.jpg",
@@ -8371,7 +8371,7 @@
           },
           {
             "src": "images/progress/606e6e16a1681ea.jpg",
-            "room": "욕실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/af6fd40be7ef3eb.jpg",
@@ -8379,11 +8379,11 @@
           },
           {
             "src": "images/progress/59e44fab24485da.jpg",
-            "room": "욕실"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/ead144feff320e6.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/46ca3d428282cf0.jpg",
@@ -8467,7 +8467,7 @@
           },
           {
             "src": "images/progress/f66869a5f505ae0.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/124b71c3ba52de1.jpg",
@@ -8544,7 +8544,7 @@
           },
           {
             "src": "images/progress/c7fe2ba510d1a39.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/ca9a2d13d34946c.jpg",
@@ -8923,43 +8923,43 @@
         "전": [
           {
             "src": "images/progress/3f0559c0627176d.jpg",
-            "room": "기타"
+            "room": "안방"
           },
           {
             "src": "images/progress/8b6fef09b6df6a2.jpg",
-            "room": "기타"
+            "room": "안방"
           },
           {
             "src": "images/progress/94accf30beb8296.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/9d98131b00592e5.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/2b5cccff06ffe27.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/6a45e4c55be7b2f.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/c2d648b77878da3.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/594b3a743ff70fd.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/244da21b92d270a.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/b143f4ed30821ae.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/d4516c031da5b9b.jpg",
@@ -8967,36 +8967,36 @@
           },
           {
             "src": "images/progress/d7d8a52f385df64.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/3adadf7c082b08d.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/1306c16299bf4cd.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/a3ea7692fbe9292.jpg",
-            "room": "기타"
+            "room": "발코니"
           }
         ],
         "중": [
           {
             "src": "images/progress/6624e9047f08755.jpg",
             "cat": "철거",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/f25bbd69f8c0b1b.jpg",
             "cat": "설비",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/9b6c3d3a01cf780.jpg",
             "cat": "미장방수",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/e259c6f3aa3f292.jpg",
@@ -9006,17 +9006,17 @@
           {
             "src": "images/progress/0ffe5ba7055158c.jpg",
             "cat": "창호",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/6255d31c27e01be.jpg",
             "cat": "목공",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/42aa9980eb65b9f.jpg",
             "cat": "타일",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/e7193393a9a7238.jpg",
@@ -9026,17 +9026,17 @@
           {
             "src": "images/progress/b69839c766c402d.jpg",
             "cat": "탄성",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/e0f72546ab5b6ef.jpg",
             "cat": "전기조명",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/82ea50cbfb3dea0.jpg",
             "cat": "가구",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/4df40886d224d4f.jpg",
@@ -9046,7 +9046,7 @@
           {
             "src": "images/progress/78a063f8b697bb6.jpg",
             "cat": "도어마감",
-            "room": "기타"
+            "room": "현관"
           }
         ],
         "후": [
@@ -9643,7 +9643,7 @@
           },
           {
             "src": "images/progress/6185ba4811fc494.jpg",
-            "room": "발코니"
+            "room": "주방"
           },
           {
             "src": "images/progress/b29e7dfacae78d3.jpg",
@@ -9651,7 +9651,7 @@
           },
           {
             "src": "images/progress/9640cd9bf86f68d.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/46c4cfa5f431575.jpg",
@@ -11821,7 +11821,7 @@
           },
           {
             "src": "images/progress/ca30e9cdfc7d5a2.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/c0ea84932360063.jpg",
@@ -11829,7 +11829,7 @@
           },
           {
             "src": "images/progress/c34996f737e722b.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/c670a7eabdad700.jpg",
@@ -11925,7 +11925,7 @@
           },
           {
             "src": "images/progress/8df5e13bc85d378.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/1e81bf9b0deeb71.jpg",
@@ -11933,11 +11933,11 @@
           },
           {
             "src": "images/progress/4c7cb1df9671836.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/5ffaa0334498676.jpg",
-            "room": "안방"
+            "room": "거실"
           },
           {
             "src": "images/progress/ff94fcf999a789e.jpg",
@@ -11953,7 +11953,7 @@
           },
           {
             "src": "images/progress/e2fc29f0f223a89.jpg",
-            "room": "주방"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/6ff519e4322f782.jpg",
@@ -11973,7 +11973,7 @@
           },
           {
             "src": "images/progress/66f2850defc9814.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/9007cc2151cb3fa.jpg",
@@ -12938,7 +12938,7 @@
           },
           {
             "src": "images/progress/3a134538cfc9266.jpg",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/8c413970430d7be.jpg",
@@ -13139,7 +13139,7 @@
           {
             "src": "images/progress/ce3538bd645f7a1.jpg",
             "cat": "미장",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/ccb6e99ce82a161.jpg",
@@ -13556,7 +13556,7 @@
           },
           {
             "src": "images/progress/c6d62f11a5cb8f0.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/cf764621ad06e91.jpg",
@@ -13564,7 +13564,7 @@
           },
           {
             "src": "images/progress/c1443956a53be4b.jpg",
-            "room": "현관"
+            "room": "거실"
           },
           {
             "src": "images/progress/b85fa1e416ec75f.jpg",
@@ -13572,7 +13572,7 @@
           },
           {
             "src": "images/progress/403337e8604da60.jpg",
-            "room": "침실"
+            "room": "현관"
           },
           {
             "src": "images/progress/9cda8b76df9b9aa.jpg",
@@ -13600,11 +13600,11 @@
           },
           {
             "src": "images/progress/0f75d586d173f42.jpg",
-            "room": "발코니"
+            "room": "침실"
           },
           {
             "src": "images/progress/0f490b71f462185.jpg",
-            "room": "발코니"
+            "room": "침실"
           },
           {
             "src": "images/progress/dadb77a2046cdd0.jpg",
@@ -13612,7 +13612,7 @@
           },
           {
             "src": "images/progress/1b2d3f1a8434390.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/4eb8eb63b2ca4b1.jpg",
@@ -13628,7 +13628,7 @@
           },
           {
             "src": "images/progress/dfea9cc5a41e99c.jpg",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/8cd07c80047e9b7.jpg",
@@ -14005,7 +14005,7 @@
           },
           {
             "src": "images/progress/451ee092ed836a1.jpg",
-            "room": "발코니"
+            "room": "주방"
           }
         ],
         "후": [
@@ -14643,19 +14643,19 @@
         "전": [
           {
             "src": "images/progress/c3935f7fce56455.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/cefe3286f7b1ff2.jpg",
-            "room": "욕실"
+            "room": "침실"
           },
           {
             "src": "images/progress/c7da32a3f6077fc.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/c0037342fa60fc6.jpg",
-            "room": "침실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c7902060d07d580.jpg",
@@ -14671,11 +14671,11 @@
           },
           {
             "src": "images/progress/c7cd87ac6f7c6ed.jpg",
-            "room": "주방"
+            "room": "거실"
           },
           {
             "src": "images/progress/c27c246441f7d2b.jpg",
-            "room": "욕실"
+            "room": "주방"
           },
           {
             "src": "images/progress/c62347f77580851.jpg",
@@ -14756,7 +14756,7 @@
           {
             "src": "images/progress/cf9e7021384ad0f.jpg",
             "cat": "미장",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/ca858d8d7a64e0b.jpg",
@@ -14776,12 +14776,12 @@
           {
             "src": "images/progress/c4fb15f38219134.jpg",
             "cat": "도배",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/c7477f5329d5a81.jpg",
             "cat": "타일",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/ceb36202f77f346.jpg",
@@ -14791,12 +14791,12 @@
           {
             "src": "images/progress/cfced90b1b41ff8.jpg",
             "cat": "도기셋팅",
-            "room": "거실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c173a4c391dbecf.jpg",
             "cat": "필름,조명",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/c584951162274c7.jpg",
@@ -15058,7 +15058,7 @@
         "전": [
           {
             "src": "images/progress/c4bcdcd31eb0415.jpg",
-            "room": "욕실"
+            "room": "침실"
           },
           {
             "src": "images/progress/c029980d6fde324.jpg",
@@ -15066,7 +15066,7 @@
           },
           {
             "src": "images/progress/ccd47db45011a6f.jpg",
-            "room": "주방"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c11bac8d5d63c3f.jpg",
@@ -15074,19 +15074,19 @@
           },
           {
             "src": "images/progress/c16fa62da37daeb.jpg",
-            "room": "거실"
+            "room": "주방"
           },
           {
             "src": "images/progress/c20af67541e7e64.jpg",
-            "room": "거실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/cdc4dc347a83889.jpg",
-            "room": "욕실"
+            "room": "거실"
           },
           {
             "src": "images/progress/c1f0e9eb5c9f40d.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/c81b96250121219.jpg",
@@ -15114,7 +15114,7 @@
           },
           {
             "src": "images/progress/16acb310394f3b0.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/08ab9838d8d8e7a.jpg",
@@ -15186,7 +15186,7 @@
           },
           {
             "src": "images/progress/fa4d8e8015b331f.jpg",
-            "room": "발코니"
+            "room": "주방"
           },
           {
             "src": "images/progress/e195c36d3a8b0cd.jpg",
@@ -15194,7 +15194,7 @@
           },
           {
             "src": "images/progress/95c7694498e6460.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/7dbe46afd6d0257.jpg",
@@ -15206,11 +15206,11 @@
           },
           {
             "src": "images/progress/8f93e89e24ae443.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/3578a4a7b3f5d50.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/9fd5d8eef308f66.jpg",
@@ -15218,7 +15218,7 @@
           },
           {
             "src": "images/progress/796f9abebbe13cf.jpg",
-            "room": "주방"
+            "room": "거실"
           },
           {
             "src": "images/progress/dbb6c1310d4c8f4.jpg",
@@ -15364,7 +15364,7 @@
           },
           {
             "src": "images/progress/ed08f7a57388c2b.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/best/u-52331d2547f0756.jpg",
@@ -15611,15 +15611,15 @@
           },
           {
             "src": "images/progress/c0fea24ab8ff208.jpg",
-            "room": "침실"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/cf3be68769fe8a6.jpg",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/cf95032b7d3c1ce.jpg",
-            "room": "침실"
+            "room": "안방"
           },
           {
             "src": "images/progress/c91b7d855087054.jpg",
@@ -15639,15 +15639,15 @@
           },
           {
             "src": "images/progress/4af3261fcfd69a4.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/d6e8b565dad8a45.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/3274776e7bbc7d9.jpg",
-            "room": "현관"
+            "room": "거실"
           },
           {
             "src": "images/progress/f0c93fa9a5d9e8c.jpg",
@@ -15699,7 +15699,7 @@
           },
           {
             "src": "images/progress/0180b12c301fa99.jpg",
-            "room": "침실"
+            "room": "안방"
           },
           {
             "src": "images/progress/48df77f3580a5c8.jpg",
@@ -15719,11 +15719,11 @@
           },
           {
             "src": "images/progress/8ddd12609628dab.jpg",
-            "room": "드레스룸"
+            "room": "현관"
           },
           {
             "src": "images/progress/fd5f58b5da64bd6.jpg",
-            "room": "침실"
+            "room": "안방"
           },
           {
             "src": "images/progress/4172f18025d48f2.jpg",
@@ -15731,35 +15731,35 @@
           },
           {
             "src": "images/progress/679419fde34d06f.jpg",
-            "room": "욕실"
+            "room": "안방"
           },
           {
             "src": "images/progress/7178976d04bf34f.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/cb3d2dab8adf7ac.jpg",
-            "room": "거실"
-          },
-          {
-            "src": "images/progress/6c83c4dc6aca6c1.jpg",
-            "room": "욕실"
-          },
-          {
-            "src": "images/progress/2fb81b4c72b9972.jpg",
-            "room": "거실"
-          },
-          {
-            "src": "images/progress/5e769e49e8dfc33.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/0caf43b65425022.jpg",
             "room": "드레스룸"
           },
           {
-            "src": "images/progress/46b40c930631bcc.jpg",
+            "src": "images/progress/cb3d2dab8adf7ac.jpg",
             "room": "욕실"
+          },
+          {
+            "src": "images/progress/6c83c4dc6aca6c1.jpg",
+            "room": "안방"
+          },
+          {
+            "src": "images/progress/2fb81b4c72b9972.jpg",
+            "room": "드레스룸"
+          },
+          {
+            "src": "images/progress/5e769e49e8dfc33.jpg",
+            "room": "욕실"
+          },
+          {
+            "src": "images/progress/0caf43b65425022.jpg",
+            "room": "거실"
+          },
+          {
+            "src": "images/progress/46b40c930631bcc.jpg",
+            "room": "주방"
           },
           {
             "src": "images/progress/ec1503cc5ef9c53.jpg",
@@ -15767,11 +15767,11 @@
           },
           {
             "src": "images/progress/1ada5b7198e2312.jpg",
-            "room": "발코니"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/4e530defef0ceca.jpg",
-            "room": "발코니"
+            "room": "욕실"
           },
           {
             "src": "images/progress/61ae698b856391d.jpg",
@@ -15786,7 +15786,7 @@
           {
             "src": "images/progress/c7352f34ed8e22e.jpg",
             "cat": "철거",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/c2efe3a7f65d6d2.jpg",
@@ -15836,7 +15836,7 @@
           {
             "src": "images/progress/ce032e545059ff0.jpg",
             "cat": "탄성,도배",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/c51e016fb91626d.jpg",
@@ -15900,7 +15900,7 @@
           },
           {
             "src": "images/progress/c42484296c51ab6.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/best/u-c77309e1a6538dc.jpg",
@@ -15961,7 +15961,7 @@
           },
           {
             "src": "images/progress/c2ba6ab0403534a.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/best/u-15999a7d0033173.jpg",
@@ -16276,7 +16276,7 @@
           },
           {
             "src": "images/progress/62f979a003a4705.jpg",
-            "room": "발코니"
+            "room": "기타"
           },
           {
             "src": "images/progress/8df3cd452601060.jpg",
@@ -16418,16 +16418,16 @@
           {
             "src": "images/progress/c9768184317fc60.jpg",
             "cat": "가구",
-            "room": "현관"
+            "room": "주방"
           },
           {
             "src": "images/progress/c0d5bbf5562752e.jpg",
             "cat": "마감",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/cacc1ee510bc600.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/cda44145ee10f36.jpg",
@@ -16881,7 +16881,7 @@
           },
           {
             "src": "images/progress/c1cf67191ef4e72.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/2d5ff4b745dd903.jpg",
@@ -16905,7 +16905,7 @@
           },
           {
             "src": "images/progress/916d56267d392f6.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/d0987b4f26c3b94.jpg",
@@ -16957,7 +16957,7 @@
           {
             "src": "images/progress/c192d307b4bb3f1.jpg",
             "cat": "탄성,도장",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/cb5de7f9e40e940.jpg",
@@ -17324,7 +17324,7 @@
           },
           {
             "src": "images/progress/f0e402a50234032.jpg",
-            "room": "거실"
+            "room": "주방"
           },
           {
             "src": "images/progress/26f507739e17d45.jpg",
@@ -17424,7 +17424,7 @@
           },
           {
             "src": "images/progress/b220c1b89e738af.jpg",
-            "room": "거실"
+            "room": "주방"
           },
           {
             "src": "images/progress/ec13d37e52360ae.jpg",
@@ -17616,7 +17616,7 @@
           },
           {
             "src": "images/best/u-dbe95962d0c62cb.jpg",
-            "room": "거실",
+            "room": "주방",
             "orig": "images/progress/dbe95962d0c62cb.jpg"
           },
           {
@@ -18015,7 +18015,7 @@
           },
           {
             "src": "images/progress/5c2b15d7ab0436c.jpg",
-            "room": "욕실"
+            "room": "현관"
           },
           {
             "src": "images/progress/966885c865c850d.jpg",
@@ -18023,7 +18023,7 @@
           },
           {
             "src": "images/progress/1c4b55d5f28c10c.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/0a748d2f837ba36.jpg",
@@ -18035,7 +18035,7 @@
           },
           {
             "src": "images/progress/19be9b282b53a58.jpg",
-            "room": "주방"
+            "room": "발코니"
           },
           {
             "src": "images/progress/6fa3d84d24ea598.jpg",
@@ -18059,7 +18059,7 @@
           },
           {
             "src": "images/progress/c9f6a6eacdfeee9.jpg",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/f5c28f2343bcb82.jpg",
@@ -18103,11 +18103,11 @@
           },
           {
             "src": "images/progress/cde8bf7a316b32f.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/1d351422fb591ce.jpg",
-            "room": "주방"
+            "room": "거실"
           },
           {
             "src": "images/progress/b0bd79626b1512c.jpg",
@@ -18579,42 +18579,42 @@
           {
             "src": "images/progress/ce85701a58599c9.jpg",
             "cat": "목공",
-            "room": "발코니"
+            "room": "주방"
           },
           {
             "src": "images/progress/cf83f83c2563ea2.jpg",
             "cat": "타일",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c2388310c3d2458.jpg",
             "cat": "필름",
-            "room": "현관"
+            "room": "침실"
           },
           {
             "src": "images/progress/cef56668b838e80.jpg",
             "cat": "도배",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/cea09cb82fbd64d.jpg",
             "cat": "가구",
-            "room": "욕실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c7682e22bfaa414.jpg",
             "cat": "도장",
-            "room": "거실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c2e011158c1b51b.jpg",
             "cat": "도기셋팅",
-            "room": "발코니"
+            "room": "욕실"
           },
           {
             "src": "images/progress/ca90ff489dda8a1.jpg",
             "cat": "조명시공",
-            "room": "침실"
+            "room": "거실"
           }
         ],
         "후": [
@@ -19166,11 +19166,11 @@
           },
           {
             "src": "images/progress/cef999539801a44.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/05b562918e7cee7.jpg",
-            "room": "발코니"
+            "room": "침실"
           },
           {
             "src": "images/progress/e0b2d67a1bb7e1b.jpg",
@@ -19182,11 +19182,11 @@
           },
           {
             "src": "images/progress/2337ef040d0277f.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/9d38dce8dbf1002.jpg",
-            "room": "침실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/76041fa8e8d02c6.jpg",
@@ -19234,7 +19234,7 @@
           },
           {
             "src": "images/progress/d1fb61e0367624e.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/27c2f1b0ca0a4d5.jpg",
@@ -19290,11 +19290,11 @@
           },
           {
             "src": "images/progress/b6ad8af7a93a598.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/8c4fc95494d5af8.jpg",
-            "room": "욕실"
+            "room": "현관"
           },
           {
             "src": "images/progress/9f8f1010d03c2b1.jpg",
@@ -19709,7 +19709,7 @@
           },
           {
             "src": "images/progress/34cf52b62080cbb.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/cb0f9cdc8dc7609.jpg",
@@ -19773,7 +19773,7 @@
           },
           {
             "src": "images/progress/1622952828391b4.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/8e550556fa93067.jpg",
@@ -19797,11 +19797,11 @@
           },
           {
             "src": "images/progress/39c8189e7d1817a.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/b71a6e14e0ca173.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/1b581567affa98a.jpg",
@@ -19809,7 +19809,7 @@
           },
           {
             "src": "images/progress/534c26e0f9dcccd.jpg",
-            "room": "주방"
+            "room": "거실"
           },
           {
             "src": "images/progress/2e10a3196e3ccb5.jpg",
@@ -20974,7 +20974,7 @@
           },
           {
             "src": "images/progress/ced8eed33dcf796.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/cc63b9017ec74d2.jpg",
@@ -21062,7 +21062,7 @@
           },
           {
             "src": "images/progress/f0efb9b07336b95.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/2b7b3963b73e5d0.jpg",
@@ -21098,7 +21098,7 @@
           },
           {
             "src": "images/progress/ceeda5ef8e6a830.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/9b55d5b0c4169d5.jpg",
@@ -21106,7 +21106,7 @@
           },
           {
             "src": "images/progress/158d7509a2b13bd.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/27910837406eb81.jpg",
@@ -21114,7 +21114,7 @@
           },
           {
             "src": "images/progress/0198d4e829f1774.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/75ddb45cb1712e0.jpg",
@@ -21154,19 +21154,19 @@
           },
           {
             "src": "images/progress/aa6e1861a9bd880.jpg",
-            "room": "욕실"
+            "room": "발코니"
           }
         ],
         "중": [
           {
             "src": "images/progress/cfa33f21369d60f.jpg",
             "cat": "철거",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/cb8c24df9676430.jpg",
             "cat": "철거",
-            "room": "욕실"
+            "room": "기타"
           },
           {
             "src": "images/progress/cd45bbda187ad74.jpg",
@@ -21191,7 +21191,7 @@
           {
             "src": "images/progress/c190cb25c2d4ab4.jpg",
             "cat": "목공",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/c943fa77a58667d.jpg",
@@ -21206,7 +21206,7 @@
           {
             "src": "images/progress/c8dd6900a7dcff9.jpg",
             "cat": "전기,에어컨",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/cfb30e3fd4bd541.jpg",
@@ -21607,7 +21607,7 @@
           },
           {
             "src": "images/progress/8e505012c0e06c3.jpg",
-            "room": "드레스룸"
+            "room": "침실"
           },
           {
             "src": "images/progress/a998cc7ece1ca12.jpg",
@@ -21623,11 +21623,11 @@
           },
           {
             "src": "images/progress/867104172131ec4.jpg",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/936d477f74fec89.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/4f57dc1832b4758.jpg",
@@ -21635,7 +21635,7 @@
           },
           {
             "src": "images/progress/5532240ef51ad0f.jpg",
-            "room": "발코니"
+            "room": "욕실"
           },
           {
             "src": "images/progress/d376cef06ebfab8.jpg",
@@ -21643,19 +21643,19 @@
           },
           {
             "src": "images/progress/fd191377afbaa71.jpg",
-            "room": "욕실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/a61314d346a02c6.jpg",
-            "room": "욕실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/f265e1b818cdf7f.jpg",
-            "room": "발코니"
+            "room": "욕실"
           },
           {
             "src": "images/progress/22175bb6bf8ad2a.jpg",
-            "room": "발코니"
+            "room": "욕실"
           },
           {
             "src": "images/progress/1f1f82c5f119eaa.jpg",
@@ -21667,7 +21667,7 @@
           },
           {
             "src": "images/progress/98d2ee448cdcac8.jpg",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/7fcf652013b6250.jpg",
@@ -21675,7 +21675,7 @@
           },
           {
             "src": "images/progress/0ea92b2fe098695.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/79861a8080b1dbf.jpg",
@@ -21691,7 +21691,7 @@
           },
           {
             "src": "images/progress/801ce73da9abcc2.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/fe03fcde53e56bf.jpg",
@@ -22076,7 +22076,7 @@
           },
           {
             "src": "images/progress/3d1063886a58897.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/54d3d3d8e2a32c8.jpg",
@@ -22124,23 +22124,23 @@
           },
           {
             "src": "images/progress/b6fc552c05a6256.jpg",
-            "room": "발코니"
-          },
-          {
-            "src": "images/progress/cce63317d55e1bd.jpg",
-            "room": "주방"
-          },
-          {
-            "src": "images/progress/d2c61aa4e8886e9.jpg",
             "room": "욕실"
           },
           {
+            "src": "images/progress/cce63317d55e1bd.jpg",
+            "room": "침실"
+          },
+          {
+            "src": "images/progress/d2c61aa4e8886e9.jpg",
+            "room": "발코니"
+          },
+          {
             "src": "images/progress/93b936c338cce6c.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/77cb90e27aad359.jpg",
-            "room": "침실"
+            "room": "거실"
           }
         ],
         "중": [
@@ -22276,7 +22276,7 @@
         },
         {
           "src": "images/progress/0c797fc1810d800.jpg",
-          "room": "거실",
+          "room": "주방",
           "grade": 2
         },
         {
@@ -22370,7 +22370,7 @@
           },
           {
             "src": "images/progress/cd605ca4db9c097.jpg",
-            "room": "욕실"
+            "room": "침실"
           },
           {
             "src": "images/progress/ce60c1c92e9989a.jpg",
@@ -22840,7 +22840,7 @@
         "전": [
           {
             "src": "images/progress/c0dafd987af1a35.jpg",
-            "room": "욕실"
+            "room": "현관"
           },
           {
             "src": "images/progress/c7883a61dffbfbf.jpg",
@@ -22848,15 +22848,15 @@
           },
           {
             "src": "images/progress/c35e1c7776581fb.jpg",
-            "room": "현관"
+            "room": "침실"
           },
           {
             "src": "images/progress/c4a1bf9475e4c21.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/c7cd546a8aab71c.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/cf2368f8c938912.jpg",
@@ -22864,7 +22864,7 @@
           },
           {
             "src": "images/progress/cbaa10b3fe2646c.jpg",
-            "room": "발코니"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/c8176a33b24de80.jpg",
@@ -22884,7 +22884,7 @@
           },
           {
             "src": "images/progress/9d8a2ee40624e60.jpg",
-            "room": "드레스룸"
+            "room": "침실"
           },
           {
             "src": "images/progress/bc38f3631c85893.jpg",
@@ -22904,7 +22904,7 @@
           },
           {
             "src": "images/progress/5bda6de3f48d35c.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/b4bdea2b4169c05.jpg",
@@ -22912,7 +22912,7 @@
           },
           {
             "src": "images/progress/02b3bf28335f226.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/ffe4ee9d8d20745.jpg",
@@ -22928,15 +22928,15 @@
           },
           {
             "src": "images/progress/d3be1b26b7d8421.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/a53cfd6f46e90e1.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/1975212093783ec.jpg",
-            "room": "거실"
+            "room": "현관"
           },
           {
             "src": "images/progress/546082b6ab839fc.jpg",
@@ -22948,7 +22948,7 @@
           },
           {
             "src": "images/progress/c990959afd87a1f.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/c66557f9a77351f.jpg",
@@ -22964,15 +22964,15 @@
           },
           {
             "src": "images/progress/af177c711000235.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/eccc5e40664ef16.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/e8b8202ab467b6a.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/239bd336fd558e6.jpg",
@@ -22984,7 +22984,7 @@
           },
           {
             "src": "images/progress/641c50031548105.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/0f5c7b300441ded.jpg",
@@ -23050,7 +23050,7 @@
           {
             "src": "images/progress/c178acae51ef762.jpg",
             "cat": "목공",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/ce870446bda1f3a.jpg",
@@ -23080,7 +23080,7 @@
           {
             "src": "images/progress/cd36696f3eb5e11.jpg",
             "cat": "도어,가구",
-            "room": "기타"
+            "room": "거실"
           }
         ],
         "후": [
@@ -23352,27 +23352,27 @@
           },
           {
             "src": "images/progress/ccc300bd60e687c.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/cf6e4ed31257c6b.jpg",
-            "room": "기타"
-          },
-          {
-            "src": "images/progress/c35b4350ea35429.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/c19db18797e67b7.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/c32cdb87f859ae5.jpg",
             "room": "현관"
           },
           {
-            "src": "images/progress/c2945c2c62d0d6c.jpg",
+            "src": "images/progress/c35b4350ea35429.jpg",
             "room": "욕실"
+          },
+          {
+            "src": "images/progress/c19db18797e67b7.jpg",
+            "room": "발코니"
+          },
+          {
+            "src": "images/progress/c32cdb87f859ae5.jpg",
+            "room": "침실"
+          },
+          {
+            "src": "images/progress/c2945c2c62d0d6c.jpg",
+            "room": "침실"
           },
           {
             "src": "images/progress/c79fd1a85155caf.jpg",
@@ -23758,7 +23758,7 @@
         "전": [
           {
             "src": "images/progress/c819ebd9fa28f40.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/caae0087609fd38.jpg",
@@ -23778,11 +23778,11 @@
           },
           {
             "src": "images/progress/c0ba05a38211463.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/ca47fd215f135c0.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/cb0b12b896eb1ee.jpg",
@@ -23790,19 +23790,19 @@
           },
           {
             "src": "images/progress/cd10ff8703340ed.jpg",
-            "room": "주방"
-          },
-          {
-            "src": "images/progress/cc51ba947b8c61e.jpg",
             "room": "거실"
           },
           {
+            "src": "images/progress/cc51ba947b8c61e.jpg",
+            "room": "주방"
+          },
+          {
             "src": "images/progress/643d4edf2ba24ef.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/44db879b3b1a46d.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/535be45564a03ab.jpg",
@@ -23814,7 +23814,7 @@
           },
           {
             "src": "images/progress/934f619c361b7db.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/df7e8e6b2ec098c.jpg",
@@ -23822,23 +23822,23 @@
           },
           {
             "src": "images/progress/e5211230a8fe3dd.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/57717d4215f67a7.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/2a3bc041ea68ef3.jpg",
-            "room": "침실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/f7be050aae56553.jpg",
-            "room": "발코니"
+            "room": "침실"
           },
           {
             "src": "images/progress/a3909c489f1cff1.jpg",
-            "room": "발코니"
+            "room": "침실"
           },
           {
             "src": "images/progress/382e0340eb5f4f0.jpg",
@@ -23854,19 +23854,19 @@
           },
           {
             "src": "images/progress/4293a03e78232a1.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/ab8a468756d7538.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/dd99a07348b99e4.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/3946d52c1422702.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/14e6ecd61943371.jpg",
@@ -23914,11 +23914,11 @@
           },
           {
             "src": "images/progress/193e165db3d9b1c.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/d096be0880ed577.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/62da2bbece6c4a4.jpg",
@@ -23926,7 +23926,7 @@
           },
           {
             "src": "images/progress/5a8001e29e5ff74.jpg",
-            "room": "발코니"
+            "room": "침실"
           },
           {
             "src": "images/progress/f460a3cb369f3c1.jpg",
@@ -23966,7 +23966,7 @@
           {
             "src": "images/progress/c652b473dc507c0.jpg",
             "cat": "바닥샌딩",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c660bcf2bf19920.jpg",
@@ -23981,7 +23981,7 @@
           {
             "src": "images/progress/c15be64ad1bc931.jpg",
             "cat": "타일",
-            "room": "거실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c2bc05a29b99774.jpg",
@@ -24011,7 +24011,7 @@
           {
             "src": "images/progress/c99eddd67595375.jpg",
             "cat": "마감",
-            "room": "기타"
+            "room": "거실"
           }
         ],
         "후": [
@@ -24257,7 +24257,7 @@
         "전": [
           {
             "src": "images/progress/c4f71d2fc2754b0.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c2a9348447c74f6.jpg",
@@ -24281,11 +24281,11 @@
           },
           {
             "src": "images/progress/c7350c9469ff510.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/c9b4e790a5617a7.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c8ea77980d14282.jpg",
@@ -24297,7 +24297,7 @@
           },
           {
             "src": "images/progress/55ac1f70e5002e7.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/0435e76652dde69.jpg",
@@ -24313,7 +24313,7 @@
           },
           {
             "src": "images/progress/d285da765404a82.jpg",
-            "room": "발코니"
+            "room": "주방"
           },
           {
             "src": "images/progress/0e7bb16458e8681.jpg",
@@ -24333,11 +24333,11 @@
           },
           {
             "src": "images/progress/4346c287e8d4875.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/33586f32ccf08a6.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/5fcb4317de1dd5c.jpg",
@@ -24357,23 +24357,23 @@
           },
           {
             "src": "images/progress/2bac2674a6599fb.jpg",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/2cba68dc9b19125.jpg",
-            "room": "침실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/1ad0f8d7b7668b0.jpg",
-            "room": "침실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/a951a5fff5c9825.jpg",
-            "room": "욕실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/a4212aa88de6d97.jpg",
-            "room": "욕실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/0848dedc72a3bde.jpg",
@@ -24385,7 +24385,7 @@
           },
           {
             "src": "images/progress/397ff63b40f9bec.jpg",
-            "room": "발코니"
+            "room": "욕실"
           },
           {
             "src": "images/progress/4328e22bd6add90.jpg",
@@ -24405,11 +24405,11 @@
           },
           {
             "src": "images/progress/09ff74a1e0334d8.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/8d70358e03ed3ab.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/60f60c4de03bd68.jpg",
@@ -24429,11 +24429,11 @@
           },
           {
             "src": "images/progress/50e3da675faeef0.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/2654a16e85de8a3.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/27da98eaf03e58b.jpg",
@@ -24453,7 +24453,7 @@
           },
           {
             "src": "images/progress/5bf24a032c4667d.jpg",
-            "room": "거실"
+            "room": "주방"
           }
         ],
         "후": [
@@ -24776,15 +24776,15 @@
         "전": [
           {
             "src": "images/progress/c25ca882919f11f.jpg",
-            "room": "거실"
+            "room": "현관"
           },
           {
             "src": "images/progress/cb260143018e6ea.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/cc35db4bbe85503.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/ced7e83b88aafb5.jpg",
@@ -24796,23 +24796,23 @@
           },
           {
             "src": "images/progress/c9c7f4b46eee8e7.jpg",
-            "room": "거실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c040c3e6cdb71e5.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/cc1f5414c5158cd.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/c099f9828a50703.jpg",
             "room": "거실"
           },
           {
+            "src": "images/progress/cc1f5414c5158cd.jpg",
+            "room": "거실"
+          },
+          {
+            "src": "images/progress/c099f9828a50703.jpg",
+            "room": "주방"
+          },
+          {
             "src": "images/progress/53ae18ae0ca1b40.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/3aa4936ad397a78.jpg",
@@ -24852,7 +24852,7 @@
           },
           {
             "src": "images/progress/01ae0723b47920d.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/983fcc9af0349b6.jpg",
@@ -24860,7 +24860,7 @@
           },
           {
             "src": "images/progress/d94242ad586f3fc.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/6995768b7b8c269.jpg",
@@ -24868,11 +24868,11 @@
           },
           {
             "src": "images/progress/23be20b8e881f10.jpg",
-            "room": "욕실"
+            "room": "침실"
           },
           {
             "src": "images/progress/1c38b57f49a3f6a.jpg",
-            "room": "욕실"
+            "room": "침실"
           },
           {
             "src": "images/progress/1ca7e4d2aa806cb.jpg",
@@ -24880,27 +24880,27 @@
           },
           {
             "src": "images/progress/b0fab9d9e14a013.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/7f353f587da245b.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/e71cbbf5043a6f0.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/bbb2184930c9dc6.jpg",
-            "room": "기타"
-          },
-          {
-            "src": "images/progress/86799725b9def31.jpg",
             "room": "발코니"
           },
           {
+            "src": "images/progress/7f353f587da245b.jpg",
+            "room": "발코니"
+          },
+          {
+            "src": "images/progress/e71cbbf5043a6f0.jpg",
+            "room": "발코니"
+          },
+          {
+            "src": "images/progress/bbb2184930c9dc6.jpg",
+            "room": "발코니"
+          },
+          {
+            "src": "images/progress/86799725b9def31.jpg",
+            "room": "주방"
+          },
+          {
             "src": "images/progress/cd56b08b2fdabc8.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/420017842946ffb.jpg",
@@ -24908,15 +24908,15 @@
           },
           {
             "src": "images/progress/213bc1762e86f3a.jpg",
-            "room": "주방"
+            "room": "거실"
           },
           {
             "src": "images/progress/53a3555c58b857b.jpg",
-            "room": "주방"
+            "room": "침실"
           },
           {
             "src": "images/progress/7852a29d8f84071.jpg",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/38b08b1051eae9d.jpg",
@@ -24924,7 +24924,7 @@
           },
           {
             "src": "images/progress/34e3d0d18efd3bc.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/35f660202467ec0.jpg",
@@ -24940,7 +24940,7 @@
           },
           {
             "src": "images/progress/aaf7d1ae56ec4e0.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/8034b3cafe9dadc.jpg",
@@ -24960,7 +24960,7 @@
           },
           {
             "src": "images/progress/13893dd1b7b7609.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/ef6271a956a6b99.jpg",
@@ -24990,17 +24990,17 @@
           {
             "src": "images/progress/c2744d0fafc7844.jpg",
             "cat": "조적,미장",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/cdc6c3117ebe79a.jpg",
             "cat": "창호",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c01a05ad06f69a0.jpg",
             "cat": "창호",
-            "room": "발코니"
+            "room": "기타"
           },
           {
             "src": "images/progress/c385b83c7ef401d.jpg",
@@ -25010,7 +25010,7 @@
           {
             "src": "images/progress/c2e18868b4783ce.jpg",
             "cat": "전기",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c990b3d41731b65.jpg",
@@ -25025,7 +25025,7 @@
           {
             "src": "images/progress/c90e2078b8f87c1.jpg",
             "cat": "타일",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/cd72031a4e080f5.jpg",
@@ -25040,12 +25040,12 @@
           {
             "src": "images/progress/cf5a2d74183f299.jpg",
             "cat": "도기,중문,도장",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c1a596dd9fb46c6.jpg",
             "cat": "가구",
-            "room": "욕실"
+            "room": "기타"
           }
         ],
         "후": [
@@ -25140,7 +25140,7 @@
           },
           {
             "src": "images/progress/8f43c718e411c5e.jpg",
-            "room": "침실"
+            "room": "안방"
           },
           {
             "src": "images/best/u-60512e2a845abec.jpg",
@@ -25320,7 +25320,7 @@
         },
         {
           "src": "images/progress/8f43c718e411c5e.jpg",
-          "room": "침실",
+          "room": "안방",
           "grade": 1
         }
       ]
@@ -25440,7 +25440,7 @@
         "전": [
           {
             "src": "images/progress/cfb3b6f7f8753a8.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/cae1bd2d5eedde3.jpg",
@@ -25448,35 +25448,35 @@
           },
           {
             "src": "images/progress/cb37f23618c5fa7.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/c9255bc9e51836a.jpg",
-            "room": "침실"
-          },
-          {
-            "src": "images/progress/cbc72bbb39a149b.jpg",
-            "room": "발코니"
-          },
-          {
-            "src": "images/progress/ca48fddb46e2094.jpg",
-            "room": "발코니"
-          },
-          {
-            "src": "images/progress/c224a4b0fb1a7d6.jpg",
             "room": "거실"
           },
           {
-            "src": "images/progress/c271af2c49cf781.jpg",
+            "src": "images/progress/cbc72bbb39a149b.jpg",
             "room": "침실"
+          },
+          {
+            "src": "images/progress/ca48fddb46e2094.jpg",
+            "room": "침실"
+          },
+          {
+            "src": "images/progress/c224a4b0fb1a7d6.jpg",
+            "room": "드레스룸"
+          },
+          {
+            "src": "images/progress/c271af2c49cf781.jpg",
+            "room": "발코니"
           },
           {
             "src": "images/progress/cc88bbcd2d17aab.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c3fbec32a5debf5.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/69677445cf6c705.jpg",
@@ -25488,7 +25488,7 @@
           },
           {
             "src": "images/progress/95ebac7aa7e3e56.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/45262c5db73c900.jpg",
@@ -25512,7 +25512,7 @@
           },
           {
             "src": "images/progress/499fb0f1c28146c.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/ab3afd56650c26b.jpg",
@@ -25551,12 +25551,12 @@
           {
             "src": "images/progress/c9af1f620975a87.jpg",
             "cat": "철거",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/c6783f813c05c15.jpg",
             "cat": "철거",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/c9bbf16c77596bc.jpg",
@@ -25581,12 +25581,12 @@
           {
             "src": "images/progress/ca2a93f04fa63d0.jpg",
             "cat": "창호",
-            "room": "발코니"
+            "room": "기타"
           },
           {
             "src": "images/progress/cf2f28a6733d12a.jpg",
             "cat": "미장방수",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/ce66dc1f5d38383.jpg",
@@ -25621,7 +25621,7 @@
           {
             "src": "images/progress/c30aeaffdfec609.jpg",
             "cat": "도어",
-            "room": "거실"
+            "room": "주방"
           }
         ],
         "후": [
@@ -26053,19 +26053,19 @@
           },
           {
             "src": "images/progress/2b2a40d42249802.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/7b288dec4d88c78.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/2e2d50caf7ec03f.jpg",
-            "room": "침실"
+            "room": "현관"
           },
           {
             "src": "images/progress/7fad01ddbc8459f.jpg",
-            "room": "침실"
+            "room": "현관"
           },
           {
             "src": "images/progress/c192c8f199a19f4.jpg",
@@ -26077,7 +26077,7 @@
           },
           {
             "src": "images/progress/88234f22ff51ce2.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/eb878a6e3a9e6ce.jpg",
@@ -26093,7 +26093,7 @@
           },
           {
             "src": "images/progress/8ee591c1593dd8c.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/1990c02ff4cceb6.jpg",
@@ -26101,7 +26101,7 @@
           },
           {
             "src": "images/progress/22333863f4964bc.jpg",
-            "room": "발코니"
+            "room": "주방"
           },
           {
             "src": "images/progress/385d7edcdcc25cc.jpg",
@@ -26125,7 +26125,7 @@
           },
           {
             "src": "images/progress/6f749f6eebc2dc2.jpg",
-            "room": "발코니"
+            "room": "주방"
           },
           {
             "src": "images/progress/95cba3ac05c35ab.jpg",
@@ -26145,35 +26145,35 @@
           },
           {
             "src": "images/progress/091216a131bb200.jpg",
-            "room": "주방"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c145b217a1252ac.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/975088ab81b3505.jpg",
-            "room": "침실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/688136e42e01696.jpg",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/a4b3aafab2169e9.jpg",
-            "room": "발코니"
+            "room": "현관"
           }
         ],
         "중": [
           {
             "src": "images/progress/cf48624183c8984.jpg",
             "cat": "철거",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/c0ded45754aa891.jpg",
             "cat": "철거",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c862c4ff0b54d45.jpg",
@@ -26188,7 +26188,7 @@
           {
             "src": "images/progress/c10d9b9df12d8c5.jpg",
             "cat": "미장",
-            "room": "현관"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c3e02a1e27d6b1b.jpg",
@@ -27106,7 +27106,7 @@
           },
           {
             "src": "images/progress/c6e2f6b11f9e15f.jpg",
-            "room": "드레스룸"
+            "room": "현관"
           },
           {
             "src": "images/progress/c84f4a86d815b91.jpg",
@@ -27122,11 +27122,11 @@
           },
           {
             "src": "images/progress/c9c7856d4d74d95.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c1139cbabd8c67b.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/cb0fd282e3d96b2.jpg",
@@ -27178,7 +27178,7 @@
           },
           {
             "src": "images/progress/a3475ada5480446.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/ee7b51e56d571b6.jpg",
@@ -27198,15 +27198,15 @@
           },
           {
             "src": "images/progress/12fccc340b3df23.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/e406a14c4a6de1e.jpg",
-            "room": "주방"
+            "room": "거실"
           },
           {
             "src": "images/progress/fa7567e6d9f14da.jpg",
-            "room": "침실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/1896768e134cf9d.jpg",
@@ -27222,7 +27222,7 @@
           },
           {
             "src": "images/progress/ed55be8fdba72e5.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/b0de61fd16835e8.jpg",
@@ -27262,7 +27262,7 @@
           },
           {
             "src": "images/progress/3fdaf659d61b0eb.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/edfa2b3e1fe2c11.jpg",
@@ -27274,7 +27274,7 @@
           },
           {
             "src": "images/progress/2206718b53078f7.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/4f04bd7efcc15a3.jpg",
@@ -27286,7 +27286,7 @@
           },
           {
             "src": "images/progress/86e7388321f12ff.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/0ef76c5c76b8df8.jpg",
@@ -27316,7 +27316,7 @@
           {
             "src": "images/progress/c5a9996141de7e1.jpg",
             "cat": "설비,전기",
-            "room": "거실"
+            "room": "기타"
           },
           {
             "src": "images/progress/c1914b2231d3c92.jpg",
@@ -27331,7 +27331,7 @@
           {
             "src": "images/progress/c8feffefb5f6e27.jpg",
             "cat": "미장방수",
-            "room": "거실"
+            "room": "욕실"
           },
           {
             "src": "images/progress/c9b8a1ae62eace7.jpg",
@@ -27341,7 +27341,7 @@
           {
             "src": "images/progress/caa29fd465086d5.jpg",
             "cat": "타일",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/ca4995a8f21a603.jpg",
@@ -27366,7 +27366,7 @@
           {
             "src": "images/progress/c570735ae7e68b1.jpg",
             "cat": "가구",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/c7f8ae9e62f09f4.jpg",
@@ -27405,11 +27405,11 @@
           },
           {
             "src": "images/progress/c6f512854fe9c5c.jpg",
-            "room": "드레스룸"
+            "room": "기타"
           },
           {
             "src": "images/best/u-c1b2b8fcb7cdeae.jpg",
-            "room": "발코니",
+            "room": "기타",
             "orig": "images/progress/c1b2b8fcb7cdeae.jpg"
           },
           {
@@ -27686,7 +27686,7 @@
           },
           {
             "src": "images/progress/c8b3fdfd6f4418a.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/c230adaa0344bd3.jpg",
@@ -27710,11 +27710,11 @@
           },
           {
             "src": "images/progress/c587596797b6dbf.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/c30e731bb66b1cf.jpg",
-            "room": "발코니"
+            "room": "현관"
           },
           {
             "src": "images/progress/e50ffef152ce84a.jpg",
@@ -27730,7 +27730,7 @@
           },
           {
             "src": "images/progress/2c0e72bc6eb90a7.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/6d320acb40e9a10.jpg",
@@ -27754,11 +27754,11 @@
           },
           {
             "src": "images/progress/6cddf0a51cfd743.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/181a4dd737b4311.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/094b9f4a36819ef.jpg",
@@ -27766,15 +27766,15 @@
           },
           {
             "src": "images/progress/2e88ab9286192a7.jpg",
-            "room": "침실"
+            "room": "발코니"
           },
           {
             "src": "images/progress/37c14fc03a76c98.jpg",
-            "room": "침실"
+            "room": "주방"
           },
           {
             "src": "images/progress/a9ecf22d6316372.jpg",
-            "room": "욕실"
+            "room": "침실"
           },
           {
             "src": "images/progress/35a24f1dfdfedd7.jpg",
@@ -27786,7 +27786,7 @@
           },
           {
             "src": "images/progress/fa47909b30bfce4.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/9dcbc4d3eaf67fe.jpg",
@@ -27802,11 +27802,11 @@
           },
           {
             "src": "images/progress/5e6323c0d4bac73.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/af999ee860cc9e4.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/e743eb3bc56db59.jpg",
@@ -27838,7 +27838,7 @@
           },
           {
             "src": "images/progress/e949fc6369a8951.jpg",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/04bf347f46dbc84.jpg",
@@ -27854,7 +27854,7 @@
           },
           {
             "src": "images/progress/8751b4e13e011e5.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/9746a0cd258713d.jpg",
@@ -27862,15 +27862,15 @@
           },
           {
             "src": "images/progress/b808f56e41be3f1.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/abd5071c98d0101.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/489107e51582fb2.jpg",
-            "room": "침실"
+            "room": "현관"
           }
         ],
         "후": [
@@ -28238,11 +28238,11 @@
           },
           {
             "src": "images/progress/c8dc552a8ba883f.jpg",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/ca92596bd807bf8.jpg",
-            "room": "욕실"
+            "room": "주방"
           },
           {
             "src": "images/progress/c71b64b50334724.jpg",
@@ -28274,15 +28274,15 @@
           },
           {
             "src": "images/progress/d9d1639da39546c.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/883ee74e88e4484.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/a4a698545a3d82d.jpg",
-            "room": "드레스룸"
+            "room": "욕실"
           },
           {
             "src": "images/progress/cbe86a482a7ebaa.jpg",
@@ -28302,27 +28302,27 @@
           },
           {
             "src": "images/progress/de08570af36f59e.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/38dfd36b1a748fc.jpg",
-            "room": "발코니"
+            "room": "침실"
           },
           {
             "src": "images/progress/88b578828188ff5.jpg",
-            "room": "발코니"
+            "room": "거실"
           },
           {
             "src": "images/progress/d99b1aaf62180de.jpg",
-            "room": "드레스룸"
+            "room": "발코니"
           },
           {
             "src": "images/progress/b10be933160a884.jpg",
-            "room": "드레스룸"
+            "room": "발코니"
           },
           {
             "src": "images/progress/84ad405cbc6a8a1.jpg",
-            "room": "욕실"
+            "room": "주방"
           },
           {
             "src": "images/progress/b41ee015bfe9d9a.jpg",
@@ -28370,7 +28370,7 @@
           },
           {
             "src": "images/progress/7e191160aa04a92.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/34ed4075e1a1d37.jpg",
@@ -28462,7 +28462,7 @@
           },
           {
             "src": "images/best/u-49f671d9abab462.jpg",
-            "room": "기타",
+            "room": "현관",
             "orig": "images/progress/49f671d9abab462.jpg"
           },
           {
@@ -28471,7 +28471,7 @@
           },
           {
             "src": "images/progress/9059ef1a7f7e355.jpg",
-            "room": "주방"
+            "room": "현관"
           },
           {
             "src": "images/progress/eb552f8be480715.jpg",
@@ -28808,19 +28808,19 @@
         "전": [
           {
             "src": "images/progress/ca4ebf9fda33556.jpg",
-            "room": "욕실"
+            "room": "현관"
           },
           {
             "src": "images/progress/cb07b3707fee993.jpg",
-            "room": "주방"
+            "room": "기타"
           },
           {
             "src": "images/progress/cac66b20a472e2b.jpg",
-            "room": "발코니"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/ce634e5d5be832d.jpg",
-            "room": "주방"
+            "room": "거실"
           },
           {
             "src": "images/progress/c5dacc3cd1804c4.jpg",
@@ -28864,7 +28864,7 @@
           },
           {
             "src": "images/progress/ee661a6f2bb056d.jpg",
-            "room": "현관"
+            "room": "침실"
           },
           {
             "src": "images/progress/598b86b4575965e.jpg",
@@ -28896,15 +28896,15 @@
           },
           {
             "src": "images/progress/16479e3e7d2df23.jpg",
-            "room": "드레스룸"
+            "room": "현관"
           },
           {
             "src": "images/progress/5ea3afa87d49829.jpg",
-            "room": "침실"
+            "room": "거실"
           },
           {
             "src": "images/progress/73072022fea9ef9.jpg",
-            "room": "거실"
+            "room": "침실"
           },
           {
             "src": "images/progress/1c506249756c93d.jpg",
@@ -28936,15 +28936,15 @@
           },
           {
             "src": "images/progress/ae594bfc0ff635a.jpg",
-            "room": "기타"
-          },
-          {
-            "src": "images/progress/b34a4333fb1977e.jpg",
             "room": "욕실"
           },
           {
-            "src": "images/progress/73d66fc884ce144.jpg",
+            "src": "images/progress/b34a4333fb1977e.jpg",
             "room": "주방"
+          },
+          {
+            "src": "images/progress/73d66fc884ce144.jpg",
+            "room": "욕실"
           },
           {
             "src": "images/progress/1e6dfffa5d4c813.jpg",
@@ -28956,11 +28956,11 @@
           },
           {
             "src": "images/progress/6c5c3cf1ecc7823.jpg",
-            "room": "욕실"
+            "room": "주방"
           },
           {
             "src": "images/progress/f188240fd1ab15e.jpg",
-            "room": "기타"
+            "room": "현관"
           },
           {
             "src": "images/progress/c6bfd75fbcb586e.jpg",
@@ -29000,7 +29000,7 @@
           },
           {
             "src": "images/progress/57a5e10464c217b.jpg",
-            "room": "기타"
+            "room": "거실"
           }
         ],
         "후": [
@@ -29810,11 +29810,11 @@
           },
           {
             "src": "images/progress/4c5b68ca7efafa2.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/76a213782470bd6.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/d94f2689e2929b5.jpg",
@@ -29822,7 +29822,7 @@
           },
           {
             "src": "images/progress/a8350a09217c86a.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/bea967059d187a3.jpg",
@@ -29830,27 +29830,27 @@
           },
           {
             "src": "images/progress/72dc29e98c44a7e.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/8f43e9845f46ae0.jpg",
-            "room": "기타"
+            "room": "주방"
           },
           {
             "src": "images/progress/85b48fe71e4d884.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/51928e0c3699949.jpg",
-            "room": "기타"
+            "room": "드레스룸"
           },
           {
             "src": "images/progress/dc9d4df6fabd11d.jpg",
-            "room": "기타"
+            "room": "침실"
           },
           {
             "src": "images/progress/b47c472442aa45a.jpg",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/cfba917c11ab7e0.jpg",
@@ -29858,11 +29858,11 @@
           },
           {
             "src": "images/progress/9b46bedd9eb8a12.jpg",
-            "room": "기타"
+            "room": "발코니"
           },
           {
             "src": "images/progress/42674f4ffbe11a4.jpg",
-            "room": "기타"
+            "room": "욕실"
           }
         ],
         "중": [
@@ -29874,12 +29874,12 @@
           {
             "src": "images/progress/ac18ea75e9d1c3a.jpg",
             "cat": "설비",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/2df509fc80bc485.jpg",
             "cat": "미장",
-            "room": "기타"
+            "room": "욕실"
           },
           {
             "src": "images/progress/da5c397673dff9b.jpg",
@@ -29889,17 +29889,17 @@
           {
             "src": "images/progress/d65a926a912225d.jpg",
             "cat": "창호",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/73123e269e23104.jpg",
             "cat": "목공",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/2b983ee48c7ccb2.jpg",
             "cat": "타일",
-            "room": "기타"
+            "room": "거실"
           },
           {
             "src": "images/progress/31818ac83b246fa.jpg",
@@ -30001,7 +30001,7 @@
           },
           {
             "src": "images/best/u-02f3a8bb509e524.jpg",
-            "room": "드레스룸",
+            "room": "안방",
             "orig": "images/progress/02f3a8bb509e524.jpg"
           },
           {
@@ -30326,7 +30326,7 @@
         },
         {
           "src": "images/progress/02f3a8bb509e524.jpg",
-          "room": "드레스룸",
+          "room": "안방",
           "grade": 2
         },
         {
